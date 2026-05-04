@@ -1,0 +1,18 @@
+[submodule "build-files"]
+	path = build-files
+	url = git@github.com:friendlydenji/build-files.git
+[submodule "opencv"]
+	path = opencv
+	url = https://github.com/opencv/opencv.git
+[submodule "opencv_contrib"]
+	path = opencv_contrib
+	url = https://github.com/opencv/opencv_contrib.git
+[submodule "onnx"]
+	path = onnx
+	url = https://github.com/onnx/onnx.git
+[submodule "muslflt"]
+	path = muslflt
+	url = https://github.com/qnx-ports/muslflt.git
+[submodule "numpy"]
+	path = numpy
+	url = https://github.com/qnx-ports/numpy.git
